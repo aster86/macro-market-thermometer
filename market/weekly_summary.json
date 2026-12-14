@@ -1,0 +1,598 @@
+{
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-14T07:08:46",
+  "window": {
+    "start": "2000-01-01",
+    "end": "2026-12-11",
+    "position_scale": "0=위기(막대 왼쪽), 100=과열(막대 오른쪽)"
+  },
+  "cape": {
+    "month": "2026-10",
+    "value": 41.9,
+    "source": "carried"
+  },
+  "data_status": {
+    "BAA10Y": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 169136
+    },
+    "BAA": {
+      "updated": true,
+      "last_date": "2026-11-01",
+      "bytes": 20901
+    },
+    "AAA": {
+      "updated": true,
+      "last_date": "2026-11-01",
+      "bytes": 20822
+    },
+    "DGS10": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 269707
+    },
+    "DFII10": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 99887
+    },
+    "T10Y2Y": {
+      "updated": true,
+      "last_date": "2026-12-11",
+      "bytes": 210797
+    },
+    "VIXCLS": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 162292
+    },
+    "GFDEGDQ188S": {
+      "updated": true,
+      "last_date": "2026-04-01",
+      "bytes": 4920
+    },
+    "BAMLH0A0HYM2": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 12702
+    },
+    "BAMLC0A0CM": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 12696
+    },
+    "BAMLH0A3HYC": {
+      "updated": true,
+      "last_date": "2026-12-10",
+      "bytes": 12819
+    },
+    "^GSPC": {
+      "updated": true,
+      "last_date": "2026-12-11",
+      "rows": 8292
+    },
+    "^IXIC": {
+      "updated": true,
+      "last_date": "2026-12-11",
+      "rows": 8292
+    }
+  },
+  "indicators": [
+    {
+      "key": "hy_oas",
+      "name": "미 하이일드 스프레드 (HY OAS)",
+      "unit": "bp",
+      "last_date": "2026-12-10",
+      "last_value": 376.0,
+      "value_text": "376bp",
+      "position_pct": 65.7,
+      "position_text": "66%",
+      "zone": "normal",
+      "bar": {
+        "left": "2,244bp",
+        "left_date": "2008-12-15",
+        "right": "235bp",
+        "right_date": "2007-05-31",
+        "n_obs": 6771,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-10"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": 355.0,
+        "value_change": 21.0,
+        "position": 67.8,
+        "position_change": -2.1,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": 320.0,
+        "value_change": 56.0,
+        "position": 76.9,
+        "position_change": -11.2,
+        "new_data": true
+      }
+    },
+    {
+      "key": "baa10y",
+      "name": "Baa−10Y 신용 스프레드",
+      "unit": "bp",
+      "last_date": "2026-12-10",
+      "last_value": 156.0,
+      "value_text": "156bp",
+      "position_pct": 95.3,
+      "position_text": "95%",
+      "zone": "overheat",
+      "bar": {
+        "left": "616bp",
+        "left_date": "2008-12-04",
+        "right": "136bp",
+        "right_date": "2024-11-12",
+        "n_obs": 6732,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-10"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": 156.0,
+        "value_change": 0.0,
+        "position": 95.3,
+        "position_change": 0.0,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": 148.0,
+        "value_change": 8.0,
+        "position": 97.7,
+        "position_change": -2.4,
+        "new_data": true
+      }
+    },
+    {
+      "key": "baaaa",
+      "name": "Baa−Aaa 신용 격차",
+      "unit": "bp",
+      "last_date": "2026-11-01",
+      "last_value": 45.0,
+      "value_text": "45bp",
+      "position_pct": 98.8,
+      "position_text": "99%",
+      "zone": "overheat",
+      "bar": {
+        "left": "338bp",
+        "left_date": "2008-12-01",
+        "right": "43bp",
+        "right_date": "2026-07-01",
+        "n_obs": 323,
+        "series_start": "2000-01-01",
+        "series_end": "2026-11-01"
+      },
+      "wow": {
+        "date": "2026-11-01",
+        "value": 45.0,
+        "value_change": 0.0,
+        "position": 98.8,
+        "position_change": 0.0,
+        "new_data": false
+      },
+      "mom": {
+        "date": "2026-11-01",
+        "value": 45.0,
+        "value_change": 0.0,
+        "position": 98.8,
+        "position_change": 0.0,
+        "new_data": false
+      }
+    },
+    {
+      "key": "dgs10",
+      "name": "미 10년 국채금리",
+      "unit": "%",
+      "last_date": "2026-12-10",
+      "last_value": 4.93,
+      "value_text": "4.93%",
+      "position_pct": 89.9,
+      "position_text": "90%",
+      "zone": "overheat",
+      "bar": {
+        "left": "0.52%",
+        "left_date": "2020-08-04",
+        "right": "6.79%",
+        "right_date": "2000-01-20",
+        "n_obs": 6738,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-10"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": 5.01,
+        "value_change": -0.08,
+        "position": 91.2,
+        "position_change": -1.3,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": 5.1,
+        "value_change": -0.17,
+        "position": 92.7,
+        "position_change": -2.9,
+        "new_data": true
+      }
+    },
+    {
+      "key": "dfii10",
+      "name": "10년 실질금리 (TIPS)",
+      "unit": "%",
+      "last_date": "2026-12-10",
+      "last_value": 2.8,
+      "value_text": "2.80%",
+      "position_pct": 99.1,
+      "position_text": "99%",
+      "zone": "overheat",
+      "bar": {
+        "left": "-1.19%",
+        "left_date": "2021-08-03",
+        "right": "3.15%",
+        "right_date": "2008-11-21",
+        "n_obs": 5989,
+        "series_start": "2003-01-02",
+        "series_end": "2026-12-10"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": 2.9,
+        "value_change": -0.1,
+        "position": 99.5,
+        "position_change": -0.4,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": 2.86,
+        "value_change": -0.06,
+        "position": 99.3,
+        "position_change": -0.2,
+        "new_data": true
+      }
+    },
+    {
+      "key": "t10y2y",
+      "name": "10Y−2Y 커브",
+      "unit": "%p",
+      "last_date": "2026-12-11",
+      "last_value": 0.14,
+      "value_text": "+0.14%p",
+      "position_pct": 80.5,
+      "position_text": "81%",
+      "zone": "overheat",
+      "bar": {
+        "left": "+2.91%p",
+        "left_date": "2011-02-04",
+        "right": "−1.08%p",
+        "right_date": "2023-07-03",
+        "n_obs": 6739,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-11"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": 0.22,
+        "value_change": -0.08,
+        "position": 75.5,
+        "position_change": 5.0,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": 0.24,
+        "value_change": -0.1,
+        "position": 74.5,
+        "position_change": 6.0,
+        "new_data": true
+      }
+    },
+    {
+      "key": "vix",
+      "name": "VIX (변동성지수)",
+      "unit": "pt",
+      "last_date": "2026-12-10",
+      "last_value": 26.23,
+      "value_text": "26.2",
+      "position_pct": 15.4,
+      "position_text": "15%",
+      "zone": "crisis",
+      "bar": {
+        "left": "82.7",
+        "left_date": "2020-03-16",
+        "right": "9.1",
+        "right_date": "2017-11-03",
+        "n_obs": 6811,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-10"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": 21.67,
+        "value_change": 4.56,
+        "position": 30.3,
+        "position_change": -14.9,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": 18.7,
+        "value_change": 7.53,
+        "position": 44.5,
+        "position_change": -29.1,
+        "new_data": true
+      }
+    },
+    {
+      "key": "spdd",
+      "name": "S&P500 고점대비 낙폭",
+      "unit": "%",
+      "last_date": "2026-12-11",
+      "last_value": -9.6274,
+      "value_text": "−9.6%",
+      "position_pct": 43.1,
+      "position_text": "43%",
+      "zone": "normal",
+      "bar": {
+        "left": "−56.8%",
+        "left_date": "2009-03-09",
+        "right": "0.0%",
+        "right_date": "2000-03-21",
+        "n_obs": 6777,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-11"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": -6.6743,
+        "value_change": -2.9531,
+        "position": 49.4,
+        "position_change": -6.3,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": -2.8972,
+        "value_change": -6.7302,
+        "position": 62.6,
+        "position_change": -19.5,
+        "new_data": true
+      }
+    },
+    {
+      "key": "ixdd",
+      "name": "나스닥 고점대비 낙폭",
+      "unit": "%",
+      "last_date": "2026-12-11",
+      "last_value": -14.5357,
+      "value_text": "−14.5%",
+      "position_pct": 38.1,
+      "position_text": "38%",
+      "zone": "normal",
+      "bar": {
+        "left": "−77.9%",
+        "left_date": "2002-10-09",
+        "right": "0.0%",
+        "right_date": "2000-01-03",
+        "n_obs": 6777,
+        "series_start": "2000-01-03",
+        "series_end": "2026-12-11"
+      },
+      "wow": {
+        "date": "2026-12-04",
+        "value": -12.3661,
+        "value_change": -2.1697,
+        "position": 41.3,
+        "position_change": -3.2,
+        "new_data": true
+      },
+      "mom": {
+        "date": "2026-11-12",
+        "value": -8.0932,
+        "value_change": -6.4425,
+        "position": 48.5,
+        "position_change": -10.4,
+        "new_data": true
+      }
+    },
+    {
+      "key": "debt",
+      "name": "연방부채 / GDP",
+      "unit": "%",
+      "last_date": "2026-04-01",
+      "last_value": 121.1877,
+      "value_text": "121%",
+      "position_pct": 6.6,
+      "position_text": "7%",
+      "zone": "crisis",
+      "bar": {
+        "left": "133%",
+        "left_date": "2020-04-01",
+        "right": "54%",
+        "right_date": "2001-04-01",
+        "n_obs": 106,
+        "series_start": "2000-01-01",
+        "series_end": "2026-04-01"
+      },
+      "wow": {
+        "date": "2026-04-01",
+        "value": 121.1877,
+        "value_change": 0.0,
+        "position": 6.6,
+        "position_change": 0.0,
+        "new_data": false
+      },
+      "mom": {
+        "date": "2026-04-01",
+        "value": 121.1877,
+        "value_change": 0.0,
+        "position": 6.6,
+        "position_change": 0.0,
+        "new_data": false
+      }
+    },
+    {
+      "key": "cape",
+      "name": "CAPE (경기조정 PER)",
+      "unit": "배",
+      "last_date": "2026-10",
+      "last_value": 41.9,
+      "value_text": "41.9×",
+      "position_pct": 97.2,
+      "position_text": "97%",
+      "zone": "overheat",
+      "bar": {
+        "left": "13.3×",
+        "left_date": "2009-03",
+        "right": "43.8×",
+        "right_date": "2000-01",
+        "n_obs": 286,
+        "series_start": "2000-01",
+        "series_end": "2026-10"
+      },
+      "wow": {
+        "date": "2026-10",
+        "value": 41.9,
+        "value_change": 0.0,
+        "position": 97.2,
+        "position_change": 0.0,
+        "new_data": false
+      },
+      "mom": {
+        "date": "2026-10",
+        "value": 41.9,
+        "value_change": 0.0,
+        "position": 97.2,
+        "position_change": 0.0,
+        "new_data": false
+      }
+    },
+    {
+      "key": "eyreal",
+      "name": "CAPE 이익수익률 − 실질금리",
+      "unit": "%p",
+      "last_date": "2026-10",
+      "last_value": -0.3957,
+      "value_text": "−0.40%p",
+      "position_pct": 99.6,
+      "position_text": "100%",
+      "zone": "overheat",
+      "bar": {
+        "left": "+5.80%p",
+        "left_date": "2009-03",
+        "right": "−0.40%p",
+        "right_date": "2026-10",
+        "n_obs": 250,
+        "series_start": "2003-01",
+        "series_end": "2026-10"
+      },
+      "wow": {
+        "date": "2026-10",
+        "value": -0.3957,
+        "value_change": 0.0,
+        "position": 99.6,
+        "position_change": 0.0,
+        "new_data": false
+      },
+      "mom": {
+        "date": "2026-10",
+        "value": -0.3957,
+        "value_change": 0.0,
+        "position": 99.6,
+        "position_change": 0.0,
+        "new_data": false
+      }
+    }
+  ],
+  "triggers": {
+    "hy_oas": {
+      "label": "HY OAS (하이일드 스프레드)",
+      "date": "2026-12-10",
+      "value": 3.76,
+      "value_text": "376bp",
+      "status": "normal",
+      "note": "",
+      "thresholds": {
+        "warn_below": null,
+        "alert_below": 3.2,
+        "warn_above": null,
+        "alert_above": 4.5
+      }
+    },
+    "ig_oas": {
+      "label": "IG OAS (투자등급 스프레드)",
+      "date": "2026-12-10",
+      "value": 0.97,
+      "value_text": "97bp",
+      "status": "normal",
+      "note": "",
+      "thresholds": {
+        "warn_below": null,
+        "alert_below": 0.9,
+        "warn_above": null,
+        "alert_above": 1.3
+      }
+    },
+    "ccc_oas": {
+      "label": "CCC OAS (정크 최하위)",
+      "date": "2026-12-10",
+      "value": 13.81,
+      "value_text": "13.81%",
+      "status": "watch",
+      "note": "12.00% 이상",
+      "thresholds": {
+        "warn_below": null,
+        "alert_below": null,
+        "warn_above": 12.0,
+        "alert_above": 16.0
+      }
+    },
+    "baa10y": {
+      "label": "Baa−10Y 스프레드",
+      "date": "2026-12-10",
+      "value": 1.56,
+      "value_text": "156bp",
+      "status": "watch",
+      "note": "150bp 이상",
+      "thresholds": {
+        "warn_below": null,
+        "alert_below": null,
+        "warn_above": 1.5,
+        "alert_above": 1.8
+      }
+    },
+    "t10y2y": {
+      "label": "10Y−2Y 커브 0 재역전",
+      "date": "2026-12-11",
+      "value": 0.14,
+      "value_text": "+0.14%p",
+      "status": "normal",
+      "note": "정상(플러스)",
+      "thresholds": {
+        "zero": "0.00%p"
+      }
+    }
+  },
+  "trigger_summary": {
+    "hits": 0,
+    "total": 5,
+    "hit_keys": []
+  },
+  "warnings": [
+    "CAPE 갱신 실패 — 2026-10 값 유지"
+  ],
+  "interpretation": {
+    "verdict": "과열 20% 안 7개 · 중간 3개 · 위기 20% 안 2개 — 가장 과열 쪽은 주식 vs 채권 −0.40%p(100%)·실질금리(99%), 가장 위기 쪽은 부채/GDP 121%(7%)·VIX(15%).",
+    "moves": "(주간) VIX −14.9%p→15% · S&P 낙폭 −6.3%p→43%   /   (월간) VIX −29.1%p→15%",
+    "triggers": "트리거 0/5 — HY 376bp(기준 320↓·450↑) · IG 97bp(90↓·130↑) · CCC 13.81%(16↑) · Baa−10Y 156bp(180↑) · 10Y−2Y +0.14%p(역전 아님)",
+    "implication": "주가·변동성이 먼저 위기 쪽으로 밀렸다(VIX 26.2·S&P 낙폭 −9.6%). 신용 스프레드는 HY 376bp로 아직 450bp 트리거 아래 — 주식 조정이 크레딧 경계로 번지는지가 다음 분기점."
+  }
+}
